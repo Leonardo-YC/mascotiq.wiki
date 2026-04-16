@@ -1,7 +1,3 @@
-### 3. `Base-de-Datos.md` (Contiene Schema y Roles)
-
-# Base de Datos y Schema
-
 Mascotiq utiliza **Neon PostgreSQL** con el soporte de **Drizzle ORM** para una gestión de datos rápida y tipada.
 
 ## Tablas Principales
