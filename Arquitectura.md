@@ -28,4 +28,6 @@ El sistema utiliza **Server Actions** para manejar mutaciones de datos, lo que e
 3. **Persistencia:** La acción valida con Zod y guarda en Neon PostgreSQL vía Drizzle ORM.
 4. **Respuesta:** El servidor devuelve el resultado y Next.js revalida la UI.
 
-[Ir a Stack Tecnológico →](#)
+---
+
+[Ir a Stack Tecnológico →](Stack-Tecnologico)
