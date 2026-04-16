@@ -1,5 +1,3 @@
-# Webhooks en Producción
-
 El paso a producción requiere reconfigurar los enlaces de comunicación automática (Webhooks) entre los servicios de terceros y Vercel. Si este paso se omite, los usuarios no se registrarán en la base de datos y los pagos no generarán suscripciones.
 
 ## Stripe
