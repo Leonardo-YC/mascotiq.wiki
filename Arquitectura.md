@@ -1,5 +1,3 @@
-# Arquitectura del Proyecto
-
 ## Estructura de Directorios
 
 Mascotiq sigue una estructura modular basada en **Next.js App Router**:
