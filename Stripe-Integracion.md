@@ -1,5 +1,3 @@
-# Stripe — Pagos y Webhooks
-
 La integración con Stripe es robusta y maneja el ciclo de vida completo del cliente.
 
 ## Componentes de la Integración
