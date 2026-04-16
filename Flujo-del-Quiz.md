@@ -9,7 +9,7 @@ El quiz es el punto de entrada principal al producto de Mascotiq. Guía al usuar
 ```text
 Paso 1: Especie          Paso 2: Datos           Paso 3: Salud
 ┌─────────────┐         ┌─────────────────┐     ┌──────────────────┐
-│  🐕  🐈     │         │ Nombre          │     │ Estómago sensible│
+│  🐕  🐈    │         │ Nombre          │     │ Estómago sensible│
 │             │  →      │ Edad (años)     │  →  │ Piel y pelaje    │
 │  Perro      │         │ Peso (kg)       │     │ Estrés/ansiedad  │
 │  Gato       │         │ Raza (opcional) │     │ (selección       │
