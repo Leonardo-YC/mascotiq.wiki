@@ -1,5 +1,3 @@
-# Motor de Senioridad Biológica
-
 Este es el algoritmo central desarrollado por **Leonardo Yupán Crúz** para diferenciar a Mascotiq de un e-commerce tradicional.
 
 ## Lógica del Algoritmo
