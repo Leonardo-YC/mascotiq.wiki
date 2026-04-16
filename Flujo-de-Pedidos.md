@@ -1,5 +1,3 @@
-# Flujo de Pedidos
-
 ## Ciclo de Vida de un Pedido
 
 ```text
