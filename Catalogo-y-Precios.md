@@ -1,5 +1,3 @@
-# Catálogo y Precios
-
 ## Modelo de Precios
 
 Mascotiq tiene **dos tipos de precios**:
