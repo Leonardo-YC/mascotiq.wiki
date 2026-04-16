@@ -1,5 +1,3 @@
-# Variables de Entorno
-
 Todas las variables van en `.env.local` en la raíz del proyecto. Este archivo **nunca debe subirse al repositorio**.
 
 ## Base de Datos
