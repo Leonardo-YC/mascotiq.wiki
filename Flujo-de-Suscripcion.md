@@ -1,5 +1,3 @@
-# Flujo de Suscripción
-
 ## Diagrama Completo
 
 ```text
