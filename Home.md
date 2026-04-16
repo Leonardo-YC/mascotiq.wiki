@@ -8,7 +8,7 @@ Bienvenido a la documentación completa de **Mascotiq**, plataforma de suscripci
 
 Mascotiq es una aplicación web SaaS que determina la **etapa biológica real** de cada mascota (cachorro, adulto o senior) y le asigna automáticamente un plan nutricional mensual con suplementos especializados. El cliente se suscribe una sola vez y recibe su caja cada mes.
 
-El proyecto fue diseñado y desarrollado íntegramente por **Leonardo Yupán Cruz** como proyecto personal full-stack, integrando tecnologías de producción reales: autenticación, pagos recurrentes, IA generativa, almacenamiento de imágenes y correos transaccionales.
+El proyecto fue diseñado y desarrollado íntegramente por **Leonardo Yupán Crúz** como proyecto personal full-stack, integrando tecnologías de producción reales: autenticación, pagos recurrentes, IA generativa, almacenamiento de imágenes y correos transaccionales.
 
 ---
 
@@ -63,11 +63,11 @@ npm run dev
 
 ## Autor
 
-**Leonardo Yupán Cruz** — Desarrollador Full-Stack, estudiante de Ingeniería de Software en USMP (egreso 2027).
+**Leonardo Yupán Crúz** — Desarrollador Full-Stack, estudiante de Ingeniería de Software en USMP (egreso 2027).
 
 - GitHub: [[@Leonardo-YC](https://github.com/Leonardo-YC)](https://github.com/Leonardo-YC)
-- LinkedIn: [[Leonardo Yupán Cruz](https://www.linkedin.com/in/leonardo-yup%C3%A1n-cr%C3%BAz-4b7158336/)](https://www.linkedin.com/in/leonardo-yupán-crúz-4b7158336/)
+- LinkedIn: [[Leonardo Yupán Crúz](https://www.linkedin.com/in/leonardo-yup%C3%A1n-cr%C3%BAz-4b7158336/)](https://www.linkedin.com/in/leonardo-yupán-crúz-4b7158336/)
 
 ---
 
-> © 2026 Leonardo Yupán Cruz. Uso personal y educativo únicamente. Ver [[LICENSE](https://claude.ai/blob/main/LICENSE)](../blob/main/LICENSE).
+> © 2026 Leonardo Yupán Crúz. Uso personal y educativo únicamente. Ver [[LICENSE](https://claude.ai/blob/main/LICENSE)](../blob/main/LICENSE).
