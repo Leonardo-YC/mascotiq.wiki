@@ -45,4 +45,4 @@
 
 ---
 
-*© 2026 Leonardo Yupán Cruz*
+*© 2026 Leonardo Yupán Crúz*
