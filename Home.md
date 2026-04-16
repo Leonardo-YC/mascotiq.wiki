@@ -43,7 +43,7 @@ npm run dev
 
 ## Autor
 
-**Leonardo Yupán Crúz** — Desarrollador Full-Stack & Estudiante de Ingeniería de Software (USMP).
+**Leonardo Yupán Crúz** — Desarrollador Full-Stack & Estudiante de Ingeniería de Software.
 
 - GitHub: [@Leonardo-YC](https://github.com/Leonardo-YC)
 - LinkedIn: [Leonardo Yupán Crúz](https://linkedin.com)
