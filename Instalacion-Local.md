@@ -1,5 +1,3 @@
-# Instalación Local
-
 ## Requisitos Previos
 
 Antes de comenzar, asegúrate de tener:
