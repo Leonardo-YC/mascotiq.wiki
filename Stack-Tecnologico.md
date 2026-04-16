@@ -1,5 +1,3 @@
-# Stack Tecnológico
-
 Mascotiq está construido utilizando tecnologías modernas y escalables para producción.
 
 ## Frontend
