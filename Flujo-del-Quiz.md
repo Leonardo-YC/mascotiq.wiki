@@ -1,5 +1,3 @@
-# Flujo del Quiz
-
 ## Descripción
 
 El quiz es el punto de entrada principal al producto de Mascotiq. Guía al usuario a través de 3 pasos para registrar su mascota y recibir la recomendación de plan. **Requiere login** (el middleware protege `/quiz`).
