@@ -1,4 +1,12 @@
-# Mascotiq — Wiki
+<div align="center">
+  <img src="https://mascotiq.vercel.app/images/logo-email.png" alt="Mascotiq Logo" width="120" />
+  
+  # Mascotiq: Documentación Técnica y Arquitectura
+  
+  *Centro de conocimiento para la ingeniería, diseño y operaciones de la plataforma Mascotiq.*
+</div>
+
+---
 
 Bienvenido a la documentación completa de **Mascotiq**, la plataforma SaaS líder en suscripción nutricional personalizada para mascotas en etapa senior.
 
@@ -31,7 +39,7 @@ Mascotiq utiliza [Stripe](Stripe-Integracion) para finanzas, [Clerk](Clerk-Integ
 ## Inicio Rápido
 
 ```bash
-git clone https://github.com/Leonardo-YC/mascotiq.git
+git clone [https://github.com/Leonardo-YC/mascotiq.git](https://github.com/Leonardo-YC/mascotiq.git)
 cd mascotiq
 npm install
 # Configura tus variables en .env.local
