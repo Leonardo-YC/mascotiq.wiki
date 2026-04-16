@@ -1,5 +1,3 @@
-# Gemini AI — Asistente Nutricional
-
 Mascotiq integra **Google Gemini 1.5 Flash** para ofrecer soporte experto instantáneo a los dueños de mascotas.
 
 ## Funcionalidades
