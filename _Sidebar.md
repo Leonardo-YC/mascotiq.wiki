@@ -1,5 +1,3 @@
-## Mascotiq Wiki
-
 **[🏠 Inicio](Home)**
 
 ---
